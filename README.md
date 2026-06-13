@@ -7,7 +7,7 @@ AI-driven crypto market anomaly detector. Real-time volatility pulse analysis, t
 ---
 
 ### 🔗 Quick Access
-* **🚀 [Launch AI Market Pulse Dashboard](https://你的用户名.github.io/btctimer-ai-market-pulse/)**
+* **🚀 [Launch AI Market Pulse Dashboard](https://jayccheung.github.io/btctimer-ai-market-pulse/)**
 * **🌐 [Visit BTCTimer AI Terminal](https://btctimer.app/)** — *Full-scale AI diagnostic suite, multi-asset risk matrix, and institutional market sentiment analysis.*
 
 ---
